@@ -1,1 +1,1 @@
-Test Wiki with secret!
+Test Wiki with wrong secret!
