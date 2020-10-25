@@ -1,2 +1,1 @@
-Welcome to the azure wiki!
-Hello
+Test Wiki!
